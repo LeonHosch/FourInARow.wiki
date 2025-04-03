@@ -12,7 +12,7 @@ Welcome to the FourInARow wiki!
 * Remove PyLint warnings (Linter warnings)
 * create AUTHORS, LICENSE, CHANGELOG, README.md
 * SuperLinter (not just Linting, add Code Formatters)
-* Dependabot (invalid / insecure tooling, baseline configuration checking) 
+* Dependabot (Vulnerability alerts, invalid / insecure tooling, baseline configuration checking) 
 
 ## Medium Priority
 
