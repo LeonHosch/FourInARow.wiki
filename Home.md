@@ -17,6 +17,9 @@ Welcome to the FourInARow wiki!
 * pip requirements.txt (to point to pdm with standard Python tools)
 * pdm (package and dependency management, configuration management of Python packages)
     * for all other Python packages than PDM itself
+* application debugging (prefer debugpy over deprecated python debugger)
+    * https://code.visualstudio.com/docs/python/debugging
+    * launch.json : "type": "debugpy" instead "type": "python"
 
 ## Follow up
 
