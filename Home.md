@@ -16,7 +16,7 @@ Welcome to the FourInARow wiki!
 * pip requirements.txt
 * pdm (package and dependency management, configuration management of Python packages)
 
-## Medium Priority
+## Follow up
 
 * SW Architecture
     * Python logging library usage
@@ -33,6 +33,9 @@ Welcome to the FourInARow wiki!
         * neural network / ML player
         * Zero-Knowledge-ML-Player
         * other approaches?
+* Clean Code approaches and refactor
+    * Follow SOLID, SRP, OCP, LSP, ISP, DIP
+    * DRY, KISS, ...
 * Shift Left
 * VSCode Extensions
 * unittest, Pytest
