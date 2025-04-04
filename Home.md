@@ -44,6 +44,7 @@ Welcome to the FourInARow wiki!
 * Shift Left
 * VSCode Extensions
 * unittest, Pytest
+* Where does it make sense to batch script vs. procedural programming vs. Object orientation vs. Functional Programming ?
 * run tests as a GitHub action
 * coverage analysis (line coverage, branch coverage, function coverage, module coverage)
 * Gherkin as a test specification, requirements description, acceptance criteria for feature development
@@ -54,3 +55,4 @@ Welcome to the FourInARow wiki!
     * write unit test before implementation to specify expected behavior
 * TDD
 * BDD (Python Behave)
+* Functional Programming (FP) in Python -> Code rewrite or refactoring
