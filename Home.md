@@ -3,7 +3,7 @@ Welcome to the FourInARow wiki!
 # Changelog
 
 * initial commit (Four in a Row running in console version for one human player and random AI player)
-* First GitHub Action on community runner (As a build step to include in a tool chain) 
+* First GitHub Action on community runner (Pylint as a build step to include in a development tool chain) 
 
 # Todo
 
