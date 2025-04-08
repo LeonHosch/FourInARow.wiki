@@ -12,7 +12,7 @@ Welcome to the FourInARow wiki!
 * Remove PyLint warnings (Linter warnings)
 * create AUTHORS, LICENSE, CHANGELOG, README.md
 * SuperLinter (not just Linting, add Code Formatters) as a GitHub action
-    * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml...
+    * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
 * Dependabot (Vulnerability alerts, invalid / insecure tooling, baseline configuration checking)
 * pip requirements.txt (to point to pdm with standard Python tools)
 * pdm (package and dependency management, configuration management of Python packages)
