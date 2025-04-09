@@ -20,6 +20,8 @@ Welcome to the FourInARow wiki!
 * application debugging (prefer debugpy over deprecated python debugger)
     * https://code.visualstudio.com/docs/python/debugging
     * launch.json : "type": "debugpy" instead "type": "python"
+* unittest, Pytest
+* coverage analysis (line coverage, branch coverage, function coverage, module coverage)
 
 ## Follow up
 
@@ -29,6 +31,7 @@ Welcome to the FourInARow wiki!
         * move generator (legal moves)
         * separate player or engine interface
         * config handling like TOML, YAML, JSON, XML
+        * game history (iterate through history to replay)
     * command line interface
     * implementation of players
         * human player (capable playing either one or the other side)
@@ -43,10 +46,8 @@ Welcome to the FourInARow wiki!
     * DRY, KISS, ...
 * Shift Left
 * VSCode Extensions
-* unittest, Pytest
 * Where does it make sense to batch script vs. procedural programming vs. Object orientation vs. Functional Programming ?
 * run tests as a GitHub action
-* coverage analysis (line coverage, branch coverage, function coverage, module coverage)
 * Gherkin as a test specification, requirements description, acceptance criteria for feature development
 * when to use which root cause search approach?
     * Logging analysis (during runtime, post mortem),
