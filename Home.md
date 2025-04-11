@@ -6,11 +6,13 @@ Welcome to the FourInARow wiki!
 
 * SuperLinter (not just Linting, add Code Formatters) as a GitHub action
     * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
+    * include SuperLinter as a badge in README reflecting the current status
 * Dependabot (Vulnerability alerts, invalid / insecure tooling, baseline configuration checking)
 * application debugging (prefer debugpy over deprecated python debugger)
     * https://code.visualstudio.com/docs/python/debugging
     * launch.json : "type": "debugpy" instead "type": "python"
 * run tests and coverage analysis as a GitHub action
+    * Code Coverage badge and Test badge in README reflecting the current status
 
 ## Follow up
 
