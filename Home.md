@@ -1,27 +1,15 @@
 Welcome to the FourInARow wiki!
 
-# Changelog
-
-* initial commit (Four in a Row running in console version for one human player and random AI player)
-* First GitHub Action on community runner (Pylint as a build step to include in a development tool chain) 
-
 # Todo
 
 ## Next Steps
 
-* Remove PyLint warnings (Linter warnings)
-* create AUTHORS, LICENSE, CHANGELOG, README.md
 * SuperLinter (not just Linting, add Code Formatters) as a GitHub action
     * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
 * Dependabot (Vulnerability alerts, invalid / insecure tooling, baseline configuration checking)
-* pip requirements.txt (to point to pdm with standard Python tools)
-* pdm (package and dependency management, configuration management of Python packages)
-    * for all other Python packages than PDM itself
 * application debugging (prefer debugpy over deprecated python debugger)
     * https://code.visualstudio.com/docs/python/debugging
     * launch.json : "type": "debugpy" instead "type": "python"
-* unittest, Pytest
-* coverage analysis (line coverage, branch coverage, function coverage, module coverage)
 * run tests and coverage analysis as a GitHub action
 
 ## Follow up
