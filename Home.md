@@ -9,6 +9,7 @@ Welcome to the FourInARow wiki!
     * include SuperLinter as a badge in README reflecting the current status
 * run tests and coverage analysis as a GitHub action
     * Code Coverage badge and Test badge in README reflecting the current status
+* Gherkin as a test specification, requirements description, acceptance criteria for feature development
 * SW Architecture
     * Python logging library usage
     * module splitting
@@ -21,6 +22,7 @@ Welcome to the FourInARow wiki!
 ## Follow up
 
 * VSCode Extensions
+* Shift Left, Fail Early
 * SW Architecture
     * Interfaces or Abstract Classes for engines
     * implementation of players
@@ -32,9 +34,7 @@ Welcome to the FourInARow wiki!
 * Clean Code approaches and refactor
     * Follow SOLID, SRP, OCP, LSP, ISP, DIP
     * DRY, KISS, ...
-* Shift Left
 * Where does it make sense to batch script vs. procedural programming vs. Object orientation vs. Functional Programming ?
-* Gherkin as a test specification, requirements description, acceptance criteria for feature development
 * when to use which root cause search approach?
     * Logging analysis (during runtime, post mortem),
     * Application debugging (break points, stepping through code, watches)
