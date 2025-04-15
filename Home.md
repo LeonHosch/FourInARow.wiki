@@ -6,6 +6,8 @@ Welcome to the FourInARow wiki!
 
 * Python Type Annotation usage for all function, methods, variable, class attributes, parameter and return value declarations and initializations
     * Single Responsibility Principle, Statical Type Checking
+    * https://docs.python.org/3/library/typing.html
+    * Note The Python runtime does not enforce function and variable type annotations. They can be used by third party tools such as [type checkers](https://docs.python.org/3/glossary.html#term-static-type-checker), IDEs, linters, etc.
 * SuperLinter (not just Linting, add Code Formatters) as a GitHub action
     * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
     * include SuperLinter as a badge in README reflecting the current status
@@ -14,9 +16,13 @@ Welcome to the FourInARow wiki!
 * Gherkin as a test specification, requirements description, acceptance criteria for feature development
 * SW Architecture
     * Python logging library usage
+        * https://docs.python.org/3/library/logging.html#module-logging
     * module splitting
         * config handling like TOML, YAML, JSON, XML
+            * https://docs.python.org/3/library/tomllib.html#module-tomllib
+                * Added in version 3.11 to Python std libs.
     * command line interface
+        * https://docs.python.org/3/library/argparse.html
     * implementation of players
         * human player (capable playing either one or the other side)
         * random player
