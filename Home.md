@@ -18,6 +18,7 @@ Welcome to the FourInARow wiki!
     * Python logging library usage
         * https://docs.python.org/3/library/logging.html#module-logging
     * module splitting
+        * Board representation (board.py, test/test_board.py)
         * config handling like TOML, YAML, JSON, XML
             * https://docs.python.org/3/library/tomllib.html#module-tomllib
                 * Added in version 3.11 to Python std libs.
