@@ -4,6 +4,8 @@ Welcome to the FourInARow wiki!
 
 ## Next Steps
 
+* Python Type Annotation usage for all function, methods, variable, class attributes, parameter and return value declarations and initializations
+    * Single Responsibility Principle, Statical Type Checking
 * SuperLinter (not just Linting, add Code Formatters) as a GitHub action
     * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
     * include SuperLinter as a badge in README reflecting the current status
