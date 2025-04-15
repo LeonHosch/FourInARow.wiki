@@ -1,17 +1,5 @@
 Welcome to the FourInARow wiki!
 
-# Done
-
-* Dependabot (Vulnerability alerts, invalid / insecure tooling, baseline configuration checking)
-* application debugging (prefer debugpy over deprecated python debugger)
-    * https://code.visualstudio.com/docs/python/debugging
-    * launch.json : "type": "debugpy" instead "type": "python"
-* SW Architecture
-    * module splitting
-        * move generator (legal moves)
-        * separate player or engine interface
-        * game history (iterate through history to replay)
-
 # Todo
 
 ## Next Steps
