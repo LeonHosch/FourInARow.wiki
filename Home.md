@@ -1,5 +1,13 @@
 Welcome to the FourInARow wiki!
 
+# Done
+
+* SuperLinter (not just Linting, add Code Formatters) as a GitHub action
+    * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
+    * include SuperLinter as a badge in README reflecting the current status
+* run tests and coverage analysis as a GitHub action
+    * Code Coverage badge and Test badge in README reflecting the current status
+
 # Todo
 
 ## Next Steps
@@ -8,11 +16,6 @@ Welcome to the FourInARow wiki!
     * Single Responsibility Principle, Statical Type Checking
     * https://docs.python.org/3/library/typing.html
     * Note The Python runtime does not enforce function and variable type annotations. They can be used by third party tools such as [type checkers](https://docs.python.org/3/glossary.html#term-static-type-checker), IDEs, linters, etc.
-* SuperLinter (not just Linting, add Code Formatters) as a GitHub action
-    * Pylint, Black, Flake8, Ruff, Linting MD, toml, json, yaml, jscpd, ...
-    * include SuperLinter as a badge in README reflecting the current status
-* run tests and coverage analysis as a GitHub action
-    * Code Coverage badge and Test badge in README reflecting the current status
 * Gherkin as a test specification, requirements description, acceptance criteria for feature development
 * SW Architecture
     * Python logging library usage
