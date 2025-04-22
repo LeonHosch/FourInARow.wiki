@@ -30,7 +30,7 @@ Welcome to the FourInARow wiki!
 -  SW Architecture
     - [mandatory] Interfaces or Abstract Classes for engines
     - [stretch goal] implementation of players
-      - minimax player (alpha-beta-search)
+      - minimax player (alpha-beta-search, negamax variant)
       - MCTS/UCB applied to trees (UCT) player
       - neural network / ML player
       - Zero-Knowledge-ML-Player
