@@ -28,13 +28,13 @@ Welcome to the FourInARow wiki!
 - [mandatory] VSCode Extensions
 - [mandatory] Shift Left, Fail Early
 -  SW Architecture
-  - [mandatory] Interfaces or Abstract Classes for engines
-  - [stretch goal] implementation of players
-    - minimax player (alpha-beta-search)
-    - MCTS/UCB applied to trees (UCT) player
-    - neural network / ML player
-    - Zero-Knowledge-ML-Player
-    - other approaches?
+    - [mandatory] Interfaces or Abstract Classes for engines
+    - [stretch goal] implementation of players
+      - minimax player (alpha-beta-search)
+      - MCTS/UCB applied to trees (UCT) player
+      - neural network / ML player
+      - Zero-Knowledge-ML-Player
+      - other approaches?
 - [mandatory] Clean Code approaches and refactor
   - Follow SOLID, SRP, OCP, LSP, ISP, DIP
   - DRY, KISS, ...
