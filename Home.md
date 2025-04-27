@@ -33,6 +33,9 @@ Welcome to the FourInARow wiki!
   - [stretch goal] implementation of players
     - MCTS/UCB applied to trees (UCT) player
     - neural network / ML player
+      - What are well selected features in our scenario?
+      - Automatic feature detection
+      - Design of a Neural Network, Input Layer, Hidden Layer, Output Layer
     - Zero-Knowledge-ML-Player
     - other approaches?
 - [mandatory] Clean Code approaches and refactor
