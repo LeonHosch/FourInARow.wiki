@@ -22,19 +22,19 @@ Welcome to the FourInARow wiki!
   - [stretch goal, but basic functionality] implementation of players
     - human player (capable playing either one or the other side)
     - random player
+    - minimax player (alpha-beta-search, negamax variant)
 
 ## Follow up
 
 - [mandatory] VSCode Extensions
 - [mandatory] Shift Left, Fail Early
--  SW Architecture
-    - [mandatory] Interfaces or Abstract Classes for engines
-    - [stretch goal] implementation of players
-      - minimax player (alpha-beta-search, negamax variant)
-      - MCTS/UCB applied to trees (UCT) player
-      - neural network / ML player
-      - Zero-Knowledge-ML-Player
-      - other approaches?
+- SW Architecture
+  - [mandatory] Interfaces or Abstract Classes for engines
+  - [stretch goal] implementation of players
+    - MCTS/UCB applied to trees (UCT) player
+    - neural network / ML player
+    - Zero-Knowledge-ML-Player
+    - other approaches?
 - [mandatory] Clean Code approaches and refactor
   - Follow SOLID, SRP, OCP, LSP, ISP, DIP
   - DRY, KISS, ...
