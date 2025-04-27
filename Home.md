@@ -31,7 +31,9 @@ Welcome to the FourInARow wiki!
 - SW Architecture
   - [mandatory] Interfaces or Abstract Classes for engines
   - [stretch goal] implementation of players
+    - Reinforcement Learning
     - MCTS/UCB applied to trees (UCT) player
+    - AlphaZero
     - neural network / ML player
       - What are well selected features in our scenario?
       - Automatic feature detection
